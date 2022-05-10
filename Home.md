@@ -12,7 +12,8 @@
   - download
   - request free postal delivery
   - manual: where to stick them
-- facebook/twitter/telegram/... copy
+- facebook/twitter/telegram/... call to action
+  - motivation testimonial
 
 ### More
 - i18n/translation
