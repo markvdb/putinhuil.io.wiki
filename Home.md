@@ -12,6 +12,8 @@
   - download
   - request free postal delivery
   - manual: where to stick them
+- facebook/twitter/telegram/... copy
 
 ### More
 - i18n/translation
+  - ua, pl, sk, ro!
