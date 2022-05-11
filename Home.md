@@ -8,12 +8,14 @@
 - responsive! phone ui!!!
 
 ## PR and social media
-- sticker with qr code
+### sticker with qr code
   - download
   - request free postal delivery
   - manual: where to stick them
-- facebook/twitter/telegram/... call to action
-  - motivation testimonial
+### facebook/twitter/telegram/...
+- coordination: Mariana
+- call to action
+- motivation testimonial
 
 ### More
 - i18n/translation
