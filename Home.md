@@ -19,4 +19,19 @@
 
 ### More
 - i18n/translation
-  - ua, pl, sk, ro!
+  - bg: Vasil? Vania?
+  - cz: ?
+  - de: Shin?
+  - fi: ?
+  - fr: ?
+  - hu: ?
+  - it: Renzo?
+  - lv: Ieva? Kristīna?
+  - lt: ?
+  - nl: Mark
+  - pl: ?
+  - ro: ?
+  - se: ?
+  - si: ?
+  - sk: ?
+  - ua: Mariana
