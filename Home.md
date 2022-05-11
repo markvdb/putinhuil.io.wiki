@@ -12,6 +12,8 @@
   - download
   - request free postal delivery
   - manual: where to stick them
+  - logistics: Jānis?
+
 ### facebook/twitter/telegram/...
 - coordination: Mariana
 - call to action
